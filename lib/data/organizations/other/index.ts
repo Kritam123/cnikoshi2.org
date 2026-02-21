@@ -1,0 +1,1 @@
+export { otherOrganizations } from "./organizations";
